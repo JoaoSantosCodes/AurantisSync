@@ -42,7 +42,7 @@ dev = [
     "mypy>=1.0.0",
 ]
 build = [
-    "pyinstaller>=5.13.0",
+    "pyinstaller>=6.19.0",
 ]
 
 [project.scripts]
