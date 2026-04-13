@@ -31,7 +31,7 @@ dependencies = [
     "matplotlib>=3.7.0",
     "numpy>=1.24.0",
     "soundfile>=0.12.1",
-    "scipy>=1.10.0",
+    "scipy>=1.15.3",
 ]
 
 [project.optional-dependencies]
